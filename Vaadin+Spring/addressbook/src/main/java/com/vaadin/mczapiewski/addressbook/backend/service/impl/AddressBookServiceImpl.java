@@ -8,7 +8,7 @@ import java.util.Set;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
-import com.vaadin.data.util.IndexedContainer;
+import com.vaadin.v7.data.util.IndexedContainer;
 import com.vaadin.mczapiewski.addressbook.backend.dao.AddressBookDao;
 import com.vaadin.mczapiewski.addressbook.backend.model.AddressBook;
 import com.vaadin.mczapiewski.addressbook.backend.service.AddressBookService;

@@ -140,9 +140,9 @@ public class AddressBookDaoImpl implements AddressBookDao {
 	public long getAddressBookRecordCount() {
 		SqlParameterSource namedParameters = new MapSqlParameterSource("id", Integer.valueOf(1));
 		String sql = "SELECT count(*) FROM address_book";
-		long count = jdbc.queryForLong(sql, namedParameters);
+		Long count = jdbc.queryForObject(sql, namedParameters, Long.class);
 
-		return count;
+		return count == null ? 0L : count;
 	}
 
 	@Override
