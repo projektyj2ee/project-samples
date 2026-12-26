@@ -2,7 +2,7 @@ package com.vaadin.mczapiewski.addressbook.backend.service;
 
 import java.util.Set;
 
-import com.vaadin.data.util.IndexedContainer;
+import com.vaadin.v7.data.util.IndexedContainer;
 import com.vaadin.mczapiewski.addressbook.backend.model.AddressBook;
 
 /**
