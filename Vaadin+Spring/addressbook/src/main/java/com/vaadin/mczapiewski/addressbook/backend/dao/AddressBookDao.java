@@ -1,7 +1,6 @@
 package com.vaadin.mczapiewski.addressbook.backend.dao;
 
 import java.util.List;
-import java.util.Set;
 
 import com.vaadin.mczapiewski.addressbook.backend.model.AddressBook;
 
@@ -16,7 +15,7 @@ public interface AddressBookDao {
 	 * Pobiera liste danych z ksiazki adressowej
 	 * @return
 	 */
-	public Set<AddressBook> getAddressBooks();
+		List<AddressBook> getAddressBooks();
 	
 	/**
 	 * @param addressBookId
@@ -37,6 +36,8 @@ public interface AddressBookDao {
 	 * @return
 	 */
 	public boolean create(AddressBook addressBook);
+
+	public boolean delete(int addressBookId);
 	
 	/**
 	 * @param addressBooks

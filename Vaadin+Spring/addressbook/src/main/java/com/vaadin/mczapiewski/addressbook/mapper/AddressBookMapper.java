@@ -12,10 +12,10 @@ import com.vaadin.mczapiewski.addressbook.backend.model.AddressBook;
  * @author mczapiewski
  *
  */
-public class AddressBookMapper implements RowMapper {
+public class AddressBookMapper implements RowMapper<AddressBook> {
 
 	@Override
-	public Object mapRow(ResultSet rs, int rowNum) throws SQLException {
+	public AddressBook mapRow(ResultSet rs, int rowNum) throws SQLException {
 		AddressBook addressBook = new AddressBook();
 
 		addressBook.setId(rs.getInt("id"));
