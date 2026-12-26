@@ -1,8 +1,6 @@
 package com.vaadin.mczapiewski.addressbook.backend.service;
 
-import java.util.Set;
-
-import com.vaadin.v7.data.util.IndexedContainer;
+import java.util.List;
 import com.vaadin.mczapiewski.addressbook.backend.model.AddressBook;
 
 /**
@@ -15,21 +13,22 @@ public interface AddressBookService {
 	 * Metoda testowa
 	 * @return
 	 */
-	@Deprecated
-	public Set<String> getAddressBook();
-	
 	/**
 	 * DataSource dla glownej tabeli
 	 * @param fieldNames
 	 * @return
 	 */
-	public IndexedContainer getAddressBookDataSource(String[] fieldNames);
+	public List<AddressBook> getAddressBooks();
 	
 	/**
 	 * @param addressBook
 	 * @return
 	 */
 	public boolean update(AddressBook addressBook);
+
+	public boolean create(AddressBook addressBook);
+
+	public boolean delete(int addressBookId);
 	
 	/**
 	 * Tworzy randomowe dane w pustej bazie
